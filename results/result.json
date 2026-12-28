@@ -1,0 +1,17 @@
+{
+ "name": "wslb_dawid_skene",
+ "group": "B5",
+ "stage": "S-fit",
+ "verdict": "fail",
+ "reason": "not above the reference",
+ "metric": "end-model test accuracy (binary)",
+ "value": 0.6742,
+ "chance": 0.7272,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 13:57",
+ "notes": "Dawid-Skene (1979) EM label model: per-LF class-conditional confusion (abstain handled as a third outcome), class prior; posterior used to train the same end model as wsl_prog.py; 7333 unlabelled / 1851 test crops, 10 LFs; seed 777"
+}
